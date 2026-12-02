@@ -11,7 +11,7 @@
 
 ## About me
 
-- 💼 **Frontend developer with 3 years of professional experience**: Angular, RxJS and NgRx at Sportec Solutions; Lit, React and Vue at Arsmedium, where I built accessible (WCAG) white-label web components for telecom brands.
+- 💼 **Frontend developer with almost 4 years of professional experience**: Angular, RxJS and NgRx at Sportec Solutions; Lit, React and Vue at Arsmedium, where I built accessible (WCAG) white-label web components for telecom brands.
 - 🤖 **I work with AI agents every day.** I write the spec, Claude Code implements it, and I review the diff and back it with tests.
 - 🌱 **Currently deepening:** software architecture, Postgres with Row Level Security and testing with Vitest.
 - 🔄 **Career changer:** from vehicle painter and Apple support to software developer.
